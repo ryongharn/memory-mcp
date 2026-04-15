@@ -1,0 +1,19 @@
+# 仮想環境
+.venv/
+
+# SQLite データベース（記憶データは個人環境ごとに異なるため除外）
+memories.db
+memories.db-shm
+memories.db-wal
+
+# Python キャッシュ
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+# memory-mcp の依存パッケージ
+# pip install -r requirements.txt で一括インストールできます
+#
+# mcp: Anthropic 公式 MCP Python SDK
+# SQLite は Python 標準ライブラリに含まれるため追加インストール不要
+mcp>=1.27.0
